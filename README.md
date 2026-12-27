@@ -1,0 +1,1 @@
+# WS-Patinete-4.7.1-gerar-apk
