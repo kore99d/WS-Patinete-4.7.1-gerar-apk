@@ -1,0 +1,10 @@
+PASS: 116 verificações de protocolo e simulação.
+Tuya local: 43 assertions passed (protocol + virtual device, not physical BLE).
+Android picker: 14 checks passed (event reducer, not an Android device).
+Target scan: 21 checks passed (selection and lifecycle logic, radio not tested).
+Bateria + identidade: 15 verificações OK
+KCQ: 6 verificações OK
+EbikeTests: 43 checks passed
+HandoffTests: 34 checks passed
+Tuya FD50 classic + Security V2: 231 assertions passed (synthetic, no physical BLE).
+Tuya DP monitor/control: 40 checks OK

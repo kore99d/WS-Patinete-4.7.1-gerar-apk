@@ -1,0 +1,1 @@
+Tuya schema: 16 checks OK (synthetic JSON)

@@ -1,0 +1,21 @@
+{
+  "formato": "ws-patinete-perfil-v1",
+  "nome": "Bancada virtual — exemplo",
+  "campos": {
+    "roda_pol": "10",
+    "relacao": "1",
+    "pares_polos": "15",
+    "aviso_A": "",
+    "aviso_C": "",
+    "vesc_kmh": "",
+    "vesc_bateria_A": "",
+    "vesc_motor_pct": "",
+    "hiboy_kmh": "15",
+    "lab_A": "10",
+    "lab_kmh": "25",
+    "sim_A": "15",
+    "sim_kmh": "25",
+    "sim_corte_A": "35",
+    "sim_corte_C": "75"
+  }
+}

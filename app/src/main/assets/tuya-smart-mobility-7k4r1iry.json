@@ -1,0 +1,267 @@
+{
+  "function": {
+    "blelock_switch": {
+      "code": "blelock_switch",
+      "type": "Boolean",
+      "values": "{}"
+    },
+    "headlight_switch": {
+      "code": "headlight_switch",
+      "type": "Boolean",
+      "values": "{}"
+    },
+    "unit_set": {
+      "code": "unit_set",
+      "type": "Enum",
+      "values": "{\"range\":[\"km\",\"mile\"]}"
+    },
+    "cruise_switch": {
+      "code": "cruise_switch",
+      "type": "Boolean",
+      "values": "{}"
+    },
+    "level": {
+      "code": "level",
+      "type": "Enum",
+      "values": "{\"range\":[\"level_1\",\"level_2\",\"level_3\"]}"
+    },
+    "start_mode": {
+      "code": "start_mode",
+      "type": "Enum",
+      "values": "{\"range\":[\"zero_start\",\"not_zero_start\"]}"
+    },
+    "fault_detection": {
+      "code": "fault_detection",
+      "type": "Boolean",
+      "values": "{}"
+    }
+  },
+  "status_range": {
+    "blelock_switch": {
+      "code": "blelock_switch",
+      "type": "Boolean",
+      "values": "{}"
+    },
+    "speed": {
+      "code": "speed",
+      "type": "Integer",
+      "values": "{\"unit\":\"km/h\",\"min\":0,\"max\":2000,\"scale\":1,\"step\":1}"
+    },
+    "battery_percentage": {
+      "code": "battery_percentage",
+      "type": "Integer",
+      "values": "{\"unit\":\"%\",\"min\":0,\"max\":100,\"scale\":0,\"step\":1}"
+    },
+    "mileage_once": {
+      "code": "mileage_once",
+      "type": "Integer",
+      "values": "{\"unit\":\"KM\",\"min\":0,\"max\":2000,\"scale\":1,\"step\":1}"
+    },
+    "ridetime_once": {
+      "code": "ridetime_once",
+      "type": "Integer",
+      "values": "{\"unit\":\"s\",\"min\":0,\"max\":86400,\"scale\":0,\"step\":1}"
+    },
+    "headlight_switch": {
+      "code": "headlight_switch",
+      "type": "Boolean",
+      "values": "{}"
+    },
+    "unit_set": {
+      "code": "unit_set",
+      "type": "Enum",
+      "values": "{\"range\":[\"km\",\"mile\"]}"
+    },
+    "mileage_total": {
+      "code": "mileage_total",
+      "type": "Integer",
+      "values": "{\"unit\":\"KM\",\"min\":0,\"max\":5000000,\"scale\":1,\"step\":1}"
+    },
+    "cruise_switch": {
+      "code": "cruise_switch",
+      "type": "Boolean",
+      "values": "{}"
+    },
+    "level": {
+      "code": "level",
+      "type": "Enum",
+      "values": "{\"range\":[\"level_1\",\"level_2\",\"level_3\"]}"
+    },
+    "start_mode": {
+      "code": "start_mode",
+      "type": "Enum",
+      "values": "{\"range\":[\"zero_start\",\"not_zero_start\"]}"
+    },
+    "battery_status": {
+      "code": "battery_status",
+      "type": "Enum",
+      "values": "{\"range\":[\"normal\"]}"
+    },
+    "status": {
+      "code": "status",
+      "type": "Enum",
+      "values": "{\"range\":[\"normal\",\"device_fault\"]}"
+    },
+    "fault_detection": {
+      "code": "fault_detection",
+      "type": "Boolean",
+      "values": "{}"
+    }
+  },
+  "local_strategy": {
+    "1": {
+      "value_convert": "default",
+      "status_code": "blelock_switch",
+      "config_item": {
+        "statusFormat": "{\"blelock_switch\":\"$\"}",
+        "valueDesc": "{}",
+        "valueType": "Boolean",
+        "enumMappingMap": {},
+        "pid": "7k4r1iry"
+      }
+    },
+    "2": {
+      "value_convert": "default",
+      "status_code": "speed",
+      "config_item": {
+        "statusFormat": "{\"speed\":\"$\"}",
+        "valueDesc": "{\"unit\":\"km/h\",\"min\":0,\"max\":2000,\"scale\":1,\"step\":1}",
+        "valueType": "Integer",
+        "enumMappingMap": {},
+        "pid": "7k4r1iry"
+      }
+    },
+    "3": {
+      "value_convert": "default",
+      "status_code": "battery_percentage",
+      "config_item": {
+        "statusFormat": "{\"battery_percentage\":\"$\"}",
+        "valueDesc": "{\"unit\":\"%\",\"min\":0,\"max\":100,\"scale\":0,\"step\":1}",
+        "valueType": "Integer",
+        "enumMappingMap": {},
+        "pid": "7k4r1iry"
+      }
+    },
+    "5": {
+      "value_convert": "default",
+      "status_code": "mileage_once",
+      "config_item": {
+        "statusFormat": "{\"mileage_once\":\"$\"}",
+        "valueDesc": "{\"unit\":\"KM\",\"min\":0,\"max\":2000,\"scale\":1,\"step\":1}",
+        "valueType": "Integer",
+        "enumMappingMap": {},
+        "pid": "7k4r1iry"
+      }
+    },
+    "6": {
+      "value_convert": "default",
+      "status_code": "ridetime_once",
+      "config_item": {
+        "statusFormat": "{\"ridetime_once\":\"$\"}",
+        "valueDesc": "{\"unit\":\"s\",\"min\":0,\"max\":86400,\"scale\":0,\"step\":1}",
+        "valueType": "Integer",
+        "enumMappingMap": {},
+        "pid": "7k4r1iry"
+      }
+    },
+    "8": {
+      "value_convert": "default",
+      "status_code": "headlight_switch",
+      "config_item": {
+        "statusFormat": "{\"headlight_switch\":\"$\"}",
+        "valueDesc": "{}",
+        "valueType": "Boolean",
+        "enumMappingMap": {},
+        "pid": "7k4r1iry"
+      }
+    },
+    "11": {
+      "value_convert": "default",
+      "status_code": "unit_set",
+      "config_item": {
+        "statusFormat": "{\"unit_set\":\"$\"}",
+        "valueDesc": "{\"range\":[\"km\",\"mile\"]}",
+        "valueType": "Enum",
+        "enumMappingMap": {},
+        "pid": "7k4r1iry"
+      }
+    },
+    "12": {
+      "value_convert": "default",
+      "status_code": "mileage_total",
+      "config_item": {
+        "statusFormat": "{\"mileage_total\":\"$\"}",
+        "valueDesc": "{\"unit\":\"KM\",\"min\":0,\"max\":5000000,\"scale\":1,\"step\":1}",
+        "valueType": "Integer",
+        "enumMappingMap": {},
+        "pid": "7k4r1iry"
+      }
+    },
+    "13": {
+      "value_convert": "default",
+      "status_code": "cruise_switch",
+      "config_item": {
+        "statusFormat": "{\"cruise_switch\":\"$\"}",
+        "valueDesc": "{}",
+        "valueType": "Boolean",
+        "enumMappingMap": {},
+        "pid": "7k4r1iry"
+      }
+    },
+    "14": {
+      "value_convert": "default",
+      "status_code": "level",
+      "config_item": {
+        "statusFormat": "{\"level\":\"$\"}",
+        "valueDesc": "{\"range\":[\"level_1\",\"level_2\",\"level_3\"]}",
+        "valueType": "Enum",
+        "enumMappingMap": {},
+        "pid": "7k4r1iry"
+      }
+    },
+    "16": {
+      "value_convert": "default",
+      "status_code": "start_mode",
+      "config_item": {
+        "statusFormat": "{\"start_mode\":\"$\"}",
+        "valueDesc": "{\"range\":[\"zero_start\",\"not_zero_start\"]}",
+        "valueType": "Enum",
+        "enumMappingMap": {},
+        "pid": "7k4r1iry"
+      }
+    },
+    "19": {
+      "value_convert": "default",
+      "status_code": "battery_status",
+      "config_item": {
+        "statusFormat": "{\"battery_status\":\"$\"}",
+        "valueDesc": "{\"range\":[\"normal\"]}",
+        "valueType": "Enum",
+        "enumMappingMap": {},
+        "pid": "7k4r1iry"
+      }
+    },
+    "25": {
+      "value_convert": "default",
+      "status_code": "status",
+      "config_item": {
+        "statusFormat": "{\"status\":\"$\"}",
+        "valueDesc": "{\"range\":[\"normal\",\"device_fault\"]}",
+        "valueType": "Enum",
+        "enumMappingMap": {},
+        "pid": "7k4r1iry"
+      }
+    },
+    "26": {
+      "value_convert": "default",
+      "status_code": "fault_detection",
+      "config_item": {
+        "statusFormat": "{\"fault_detection\":\"$\"}",
+        "valueDesc": "{}",
+        "valueType": "Boolean",
+        "enumMappingMap": {},
+        "pid": "7k4r1iry"
+      }
+    }
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "mac": "AA:BB:CC:DD:EE:FF",
+  "uuid": "factorytest00001",
+  "local_key": "ABCDEFGHIJKLMNOP",
+  "device_id": "testdevice000000000001",
+  "sec_key": "qrstuvwxyzABCDEF"
+}

@@ -1,0 +1,19 @@
+plugins { id 'com.android.application' }
+android {
+    namespace 'com.oficina.patinetetool'
+    compileSdk 34
+    defaultConfig {
+        applicationId 'com.ws.eletronica.voltbench'
+        minSdk 26
+        targetSdk 34
+        versionCode 26
+        versionName '4.7.0'
+    }
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+}
+
+dependencies { implementation files('libs/usb-serial-for-android-3.8.1.jar') }
+

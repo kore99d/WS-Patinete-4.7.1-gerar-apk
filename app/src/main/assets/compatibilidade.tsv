@@ -1,0 +1,110 @@
+VESC original 5.03 / 6.00|Ajustes USB, telemetria BLE/USB|Versão + quadro de limites compatível; ajuste temporário e leitura de retorno.
+VESC Labs Minim / Classic / Duet / Pronto / Maxim|Candidato VESC|Hardware VESC; versão exata e resposta precisam ser confirmadas; sem CAN.
+Trampa VESC 6 / STR 500|Candidato VESC|USB ou UART documentado. Configuração só no firmware suportado.
+Flipsky 75100 / 75200 / 6350 / 6.6|Candidato VESC|Confirme hardware/firmware, inclusive variantes sem VESC.
+MakerX GO-FOC / G300|Candidato VESC|Confirme firmware e esquema, não basta a marca.
+Spintend Ubox 100 / 85|Candidato VESC|Placas baseadas em VESC; sem validação física.
+Little FOCer / Cheap FOCer / Ennoid / Tronic|Candidato VESC|Compatibilidade varia com firmware.
+Xiaomi M365 original DRV 1.3.4|Leitura BLE e estacionamento|NUS 55 AA; leitura de estado e verificação de imobilidade.
+Xiaomi M365 Pro / Pro 2 / 1S / Essential / Lite|Captura e pesquisa|Variante e autenticação podem diferir.
+Xiaomi 3 / 3 Lite / 4 / 4 Pro / 4 Ultra / 5|Captura e pesquisa|Sem driver ativo certificado.
+Ninebot ES1 / ES2 / ES3 / ES4|Captura e pesquisa|5A A5 / autenticação dependem de firmware.
+Ninebot E22 / E25 / E45|Captura e pesquisa|Não aplicar comandos M365.
+Ninebot Max G30 / G30P / G30D / G30LP / G2|Captura e pesquisa|Protocolo moderno não integrado.
+Ninebot F20 / F25 / F30 / F35 / F40 / F65 / F2|Captura e pesquisa|Cliente comunitário F-series usa autenticação.
+Ninebot D18 / D28 / D38 / E2 / P65 / P100S / GT1 / GT2 / ZT3|Captura e pesquisa|Variações, não inferir protocolo.
+Hiboy S2 Pro|Ajuste BLE experimental|F1F0/F1F1; 5–25 km/h, sem leitura de retorno validada.
+Hiboy S2 / S2 Max / KS4 / Titan|Captura e pesquisa|Não usar perfil S2 Pro sem verificar revisão.
+NAVEE ST3 Pro|Detecção GATT e captura|Serviço D0FF, protocolo documentado, autenticação não implementada.
+NAVEE N40 / N65 / S65 / V40 / V50 / ST3|Captura e pesquisa|Não inferir protocolo do ST3 Pro.
+Foston S12 GTR|Captura e pesquisa|BLE se presente; identificar UUID, módulo, display e placa.
+Foston S09 / S10 / S12 / demais S-series|Captura e pesquisa|Revisão desconhecida; não aplicar comandos genéricos.
+Dualtron Eye3 / Minimotors EY3|Decodificação passiva|Quadros TX do display 1200 8N1: P8/PA; sem transmissão ao motor.
+Dualtron Mini / Thunder / Storm / Victor / Eagle / Spider / EY4|Captura e pesquisa|EY3 e EY4 podem ter protocolos diferentes.
+Focan / Sciwil GZ3 UART|Decodificação passiva|9600 8N1; P08/P14 lidos do display. Versões CAN não incluídas.
+Focan / Sciwil G51 / S866 / outros displays|Captura e pesquisa|Não assumir protocolo GZ3.
+Kugoo / KuKirin G2 / G2 Pro / G2 Max / G3 / G4 / M4 / M4 Pro|Captura e pesquisa|Display e revisão variam; serial se documentado.
+Kaabo Mantis / Wolf Warrior / Wolf King / Skywalker|Captura e pesquisa|Pode usar display Minimotors/QS-S; sem driver ativo.
+VSETT 8 / 9 / 10+ / 11+|Captura e pesquisa|Display NFC e controladora variam.
+QS-S4 / TF-100 / LT-01 / LCD-M5|Captura e pesquisa|Somente identificação e log das revisões.
+KT / DT / Lishui / Lingbo|Captura e pesquisa|UART/CAN conforme ferragem; sem mapa universal.
+FarDriver / Sabvoton / Kelly|Captura e pesquisa|Protocolos dedicados; sem comandos ativos.
+NAMI Burn-E / Klima / Stellar|Captura e pesquisa|Identificar display e controlador.
+Apollo City / Air / Phantom / Pro|Captura e pesquisa|Sem protocolo ativo nesta versão.
+NIU KQi / KQi2 / KQi3 / KQi 300|Captura e pesquisa|Sem protocolo ativo nesta versão.
+GoTrax G4 / G5 / G6 / GXL|Captura e pesquisa|Sem protocolo ativo nesta versão.
+AOVO / AOVOPRO / iScooter / Evercross / Joyor / Inokim|Captura e pesquisa|Inspeção de UUIDs e UART; não presumir compatibilidade.
+HM-10 / AT-09 / JDY / FFE0 / FFE1 / FFF0 / FFF1|Transporte BLE|Não é protocolo do motor; captura disponível.
+USB CDC-ACM / FTDI / CP210x / CH34x / PL2303|Transporte USB|Adaptador deve ser compatível e níveis elétricos verificados.
+VoltBench ESP32 VBEMU1|Emulador real de memória|Protocolo ASCII próprio, sem saída de motor.
+Speedway / EMOVE / EVOLV / Nanrobot / Turbowheel / Zero|Captura e pesquisa|EY3/QS-S4 empregados em alguns modelos; confirme revisão.
+VOTOL / ASI BAC / Moxin / Sotion / NeoPolo / SIACJ|Captura e pesquisa|Famílias citadas por software de terceiros; sem driver integrado.
+Ninebot SNSC 2.0 / 2.1 / G30 II|Captura e pesquisa|Identificar firmware e autorização do proprietário; sem flash.
+Segway GT3 / GT3 Pro / G3 / E3 / F3|Captura e pesquisa|Gerações novas não integradas.
+HC-05 / HC-06 / Bluetooth clássico SPP|Descoberta e conexão passiva|Somente dispositivos com perfil RFCOMM SPP anunciado e pareamento autorizado. Nenhum ajuste genérico.
+
+Tuya SmartLife (BLE FD50 / fabricante 07D0)|Candidato reconhecido no anúncio/GATT|Sessão autenticada depende do SDK oficial e autorização; sem controle comercial nesta edição.
+Tuya 1910 (provisionamento)|Candidato de transporte|Pode indicar gateway/provisionamento; não é prova de controle de scooter.
+YouFs-Z1 / YFS-Z1 — Foston S08/S09 Pro / Aovo Pro Tuya HH20|Identificação Tuya candidata|YouFs-A / Glidr / Tuya; FD50 v4 investigado; sessão v4 ainda não integrada; não presume compatibilidade.
+YouFs Smart / YouFs-A / Glidr / Smart Life|Pesquisa BLE v4|Marca e firmware variam. YouFs-A não conectou na unidade da oficina.
+KCQ Scooter / KCQScooter03 / iScooter / Two Dogs Droid / Mini Droid|Leitura experimental FFF7|Velocidade, bateria, falhas e marchas recebidas; sem senha e sem comandos de parâmetros.
+Lenzod / Lenzod Pro / Speed Pro|Detecção por nome e pesquisa|Projeto SpeedPro; driver ativo não integrado.
+XBOT / LebiTEC / X0Robot|Detecção por nome e pesquisa|Projeto esphome-xbot; variantes de firmware diferentes.
+MiniRobot / 365GO / AovoPro|Detecção por nome e pesquisa|Sem protocolo universal de leitura confirmado.
+JBD / Xiaoxiang / Jiabaida / Overkill Solar / LLT Power|Leitura BMS BLE ou UART experimental|FF00, FF02 escrita de consulta, FF01 notificações; tensão, corrente, SOC, NTC, células e identificação.
+Daly Smart BMS A5 legado|Leitura BMS BLE ou UART experimental|FFF0/FFF2/FFF1; consulta 90 de tensão, corrente, SOC; novas revisões podem ser diferentes.
+JK / Jikong BMS / JK02|Captura e pesquisa|FFE0/FFE1, variantes com UUID duplicado; não usar JBD/Daly.
+Bluetooth SIG DIS/BAS|Leitura padrão BLE|180A e 180F; fabricante, modelo, hardware, software, firmware e bateria conforme serviços oferecidos.
+Bafang BBSHD / BBS02 / BBS02B|Pesquisa firmware e UART|Projeto bbs-fw, não flash; CAN e UART são diferentes.
+Tongsheng TSDZ2 / TSDZ2B|Pesquisa firmware|Projetos OSF específicos por microcontrolador e display.
+Kunteng KT / OSEC / BMSBattery S-series|Pesquisa firmware|BluOsec para firmware compatível, UART; sem comando ativo nesta versão.
+Lishui / EBiCS|Pesquisa firmware|FOC aberto para placas específicas, sem interface universal.
+Hoverboard STM32F103 / GD32F103 / splitboard|Pesquisa firmware|Identifique placa inteira/split e revisão; firmware distinto por MCU e pinagem.
+Scooters/ciclomotores BLDC 48/60/72 V|Captura BLE/USB/SPP|Não inferir tensão, corrente ou protocolo pela marca.
+Monociclos elétricos / Gotway / Begode / KingSong / InMotion|Captura BLE; pesquisa|Protocolos e limites dependem do modelo. Sem escrita.
+Display Bafang 850C / 860C / 500C / SW102|Pesquisa firmware|Projetos distintos e versões UART/CAN; não se comunica automaticamente com KT.
+Kunteng KT-15A 36/48V|Escuta KT UART 9600|Perfil KT RX; quadro XOR candidato, sem escrita.
+Kunteng KT36/48SVPRDB 17A|Escuta KT UART 9600|Perfil KT RX; revisão deve corresponder ao quadro documentado.
+Kunteng KT-22A 36/48V|Escuta KT UART 9600|Perfil KT RX; revisão deve corresponder ao quadro documentado.
+Kunteng KT-25A 36/48V (1T5)|Escuta KT UART 9600|Conector não define pinagem ou protocolo.
+Kunteng KT-30A 36/48V|Escuta KT UART 9600|Perfil KT RX; sem ajuste de fábrica.
+Kunteng KT-35A Sinewave 36/48V|Escuta KT UART 9600|Perfil KT RX; sem ajuste de fábrica.
+Kunteng série KT geral|Escuta KT UART 9600|Checksum varia por revisão; captura bruta se necessário.
+KT-LCD8H / KT-LCD8HU USB|Escuta do controlador KT|Display não é porta USB de programação por ter saída USB.
+KT-LCD3 / KT-LCD5 / KT-TF04|Escuta do controlador KT|Identificar quadro de 12 bytes do controlador.
+Trampa VESC 75/300 MKIV|Candidato VESC|USB direto; leitura de firmware; ajustes somente nas versões suportadas.
+Flipsky FSESC 75300 84V350A|Candidato VESC|USB direto ou UART compatível; identificar versão.
+Flipsky FSESC 75100 / 75200|Candidato VESC|USB direto ou UART compatível; identificar versão.
+Flipsky 75100 Pro With Aluminum PCB|Candidato VESC|Firmware exato; não alterar phase filter automaticamente.
+Flipsky 75100 75V100A Single ESC|Candidato VESC|Bluetooth UART se equipado e compatível.
+Spintend Ubox Single / Dual|Candidato VESC|Sem encaminhamento CAN; somente nó acessado diretamente.
+Lacroix Stormcore|Candidato VESC|Identificação e telemetria; não presumir estágio de potência.
+FocBox Tenka / BKB Xenith|Candidato VESC|Firmware e hardware precisam ser identificados.
+DAVEGA X|Ecossistema VESC|Ler a controladora VESC; não é driver de configuração do display.
+Flipsky TFT Advanced Display V2.0|Ecossistema VESC|Ler VESC por porta autorizada; sem controle do display.
+Spintend Simple Display 3.6 LCD|Ecossistema VESC|Comunicação UART específica; monitor da controladora.
+Trampa VESC Display / Flipsky VX4 Pro / MKS ESC_BT|Ecossistema VESC|Módulo ou display pode não expor o canal VESC diretamente.
+Votol EM-50 / EM-50S|Captura diagnóstica|One-Lin, Hall ou interface de programação específica; não enviar UART genérico.
+Votol EM-100 / EM-100S|Captura CAN se equipado|SLCAN com adaptador em escuta; sem decodificação Votol.
+Votol EM-150-2 / EM-150-2SP|Captura CAN se equipado|SLCAN somente na variante CAN documentada.
+Votol EM-200-2SP|Captura CAN se equipado|SLCAN somente na variante CAN documentada.
+Grin Phaserunner V6 L10 / MT|Telemetria CA3.1 via Grin|Com Cycle Analyst conectado; não lê configuração Phaserunner diretamente.
+Grin Baserunner_Z9 V6|Telemetria CA3.1 via Grin|Com Cycle Analyst conectado; cabo de dados TRS.
+Grin Baserunner_L10 V6|Telemetria CA3.1 via Grin|Com Cycle Analyst conectado; cabo de dados TRS.
+Grin Cycle Analyst V3 / CA3-WP|Telemetria CA3.1 serial|Cabo TRS de dados 9600; selecionar km/h ou mph; cabeçalho obrigatório.
+Sabvoton SVMC72150 / SVMC72200|Escuta Modbus RTU se confirmado|Identifica resposta de leitura CRC; registradores e endereço de origem não inferidos.
+Sabvoton SVMC96120|Escuta Modbus RTU se confirmado|Confirmar barramento e adaptador; nenhum comando de motor.
+Kelly KLS H / S / RM e KBS-X|Captura diagnóstica|Interface dedicada conforme manual; sem driver Kelly integrado.
+FarDriver ND / NP|Escuta FarDriver serial|Quadros AA de 16 bytes com CRC; fluxo já ativo, baud documentado; sem mapeamento de ajustes.
+ASI BAC800 / BAC2000|Captura diagnóstica|CAN/serial conforme produto; sem interpretação de registradores.
+Lishui LSW768 / LSW1207-14-1M|Captura diagnóstica|Variante de UART conforme fabricante; não presumir JN ou KT.
+Lishui LD / LS / HJ / HD / HC / HA|Captura diagnóstica|Variações de protocolo por encomenda.
+Bafang BBS01B / BBS02B / BBSHD UART|Leitura Bafang UART 1200|Blocos 51–54 com cabo de programação e display desconectado; sem gravação.
+Bafang BBS01B / BBS02B / BBSHD CAN|Captura CAN se variante confirmada|Não usar perfil Bafang UART em CAN.
+Bafang 500C / P850C / 850C / DPC18 UART / SW102|Ecossistema Bafang UART|Configuração da controladora lida pelo cabo próprio, não do display.
+Bafang DP C18 CAN-BUS / DPC01E|Captura SLCAN|CAN com adaptador escuta; sem mapeamento de parâmetros.
+Bafang M500 / M510 / M600 / M620|Captura SLCAN|CAN com adaptador escuta; sem mapeamento de parâmetros.
+JN / OEM S866 / S900 / UKC1|Escuta JN/S866 UART 2|Só interpretar quadros que coincidam com S866 documentado; parâmetros anunciados, não confirmados.
+JN / OEM M3 / M5 / V889 / GD01|Candidato escuta JN/S866|Verificar versão; quadro não compatível fica bruto.
+OEM S810 / G51 / TF-100 / S966-NFC|Captura diagnóstica|Não assumir UART 2, Lishui ou pinagem universal por aparência.
+Xiaomi Electric Scooter 4 Pro (2ª geração, t2336)|Pesquisa — MIoT BLE autenticado|Protocolo distinto do M365 legado; driver não implementado. Não usar comandos 55 AA.

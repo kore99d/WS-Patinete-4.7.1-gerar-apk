@@ -1,0 +1,35 @@
+VESC BLDC / FOC|Firmware aberto (GPL-3.0); hardware alvo exato|https://github.com/vedderb/bldc
+VESC Tool / laboratório|Ferramenta de leitura e configuração de versões suportadas|https://vesc-project.com/
+VESC Scooter Support|Pacote para dashboards Xiaomi e Ninebot com VESC; exige versão específica|https://github.com/vedderb/vesc_pkg/tree/main/vesc_scooter_support
+Xiaomi M365 / protocolo original|Documentação comunitária; sem firmware binário distribuído|https://github.com/CamiAlfa/M365-BLE-PROTOCOL
+Xiaomi M365 OpenSource Firmware|Pesquisa de arquitetura, projeto experimental|https://github.com/casainho/xiaomi_m365_opensource_firmware
+Ninebot / protocolo legado|Documentação comunitária de frames|https://github.com/ub4raf/Ninebot-PROTOCOL
+ScooterHacking Firmware (SHFW)|Catálogo e ferramenta do projeto; somente modelos suportados|https://wiki.scooterhacking.org/doku.php?id=software
+Tuya BLE v4.2|Referência comunitária FD50; não prova revisão YouFs|https://github.com/svnmsc/tuya-ble-v4/blob/main/docs/protocol-v4.md
+Tuya local v3|Referência para dispositivos compatíveis e pareamento autorizado|https://github.com/Wheemer/local-tuya-ble
+YouFs-A|Aplicativo OEM para sondagem de capacidades|https://play.google.com/store/apps/details?id=com.yongfengshun
+Glidr YouFs v4|Aplicativo iOS independente, compatibilidade por modelo|https://apps.apple.com/br/app/glidr/id6804245209
+KCQ Scooter|Família OEM; app oficial|https://play.google.com/store/apps/details?id=com.kcq.kcqscooter
+XBOT / LebiTEC|Projeto comunitário ESPHome para variantes específicas|https://github.com/dzikus/esphome-xbot
+LENZOD / SpeedPro|Projeto comunitário BLE (MIT segundo README)|https://github.com/Buryyy/SpeedPro
+JBD / Overkill Solar|Documentação de BMS e BLE|https://github.com/FurTrader/OverkillSolarBMS
+Daly BMS A5|Referência UART de leitura|https://github.com/MottaGit/daly-bms-uart-smt32
+JK BMS|Referência ESPHome para variantes de protocolo|https://github.com/syssi/esphome-jk-bms
+Kunteng KT / OSEC|Firmware aberto STM8; não é genérico para qualquer display|https://github.com/stancecoke/BMSBattery_S_controllers_firmware
+KT display aberto|Projeto de display; arquivado|https://github.com/dkomeza/open-source-kt-display
+Lishui EBiCS|FOC aberto para placas STM32 específicas|https://github.com/EBiCS
+Bafang BBSHD / BBS02 / TSDZ2|Firmware aberto com configuração por hardware|https://github.com/danielnilsson9/bbs-fw
+Bafang BBSHD / BBS02B|Fork de firmware aberto, configuração de displays|https://github.com/Youmayu/BBS-Open-Firmware
+Tongsheng TSDZ2|Firmware aberto do controlador|https://github.com/OpenSourceEBike/TongSheng_TSDZ2_motor_controller_firmware
+Hoverboard STM32 / GD32|Firmware aberto para placas específicas; confirmar layout MCU|https://github.com/lucysrausch/hoverboard-firmware-hack
+Hoverboard FOC|Referência de controle FOC; placa/revisão específicas|https://github.com/headgep85/hoverboard-firmware-hack-FOC
+Bafang BBS UART configuração|Leitura 51–54; sem flash ou gravação|https://github.com/speedysheep/ebike-protocols/blob/main/bafang/BAFANG_UART_CONFIG_PROTOCOL.md
+KT Kunteng serial|Quadros do controlador e checksum dependente de revisão|https://github.com/dkomeza/open-source-kt-display/wiki/Communication-protocol
+S866 JN UART 2|Protocolo reverso de configuração anunciada e resposta|https://github.com/valerii-fr/S866-Display-Protocol-Documentation-JN-Protocol-/blob/main/S866_Protocol_Documentation_EN.md
+Grin Cycle Analyst 3.1|Manual de registro serial e unidades|https://ebikes.ca/documents/CycleAnalyst_V31_Web_Rev1.pdf
+CANUSB LAWICEL|Referência de adaptador CAN ASCII; escuta pré-configurada|https://www.canusb.com/support/canusb-support/
+FarDriver|Formato público de quadros binários; somente escuta|https://github.com/jackhumbert/fardriver-controllers
+Sabvoton MQ|Referência de comunicação Modbus; apenas detecção passiva nesta versão|https://github.com/slothorpe/SabvotonCommandLineInterface
+Lishui EBiCS|Firmware aberto por revisão, variedade de displays; não incorporado|https://github.com/EBiCS/EBiCS_Firmware
+Kelly KLS|Referência sobre variações de módulo Bluetooth e telemetria|https://cyclosonics.com/controllers/kelly/
+Xiaomi 4 Pro 2nd Gen t2336|Referência comunitária de autenticação SecurityChip/MIoT; apenas pesquisa|https://github.com/mehesbalazs/xiaomi-scooter-4-pro-2/blob/main/docs/protocol.md

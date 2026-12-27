@@ -1,0 +1,45 @@
+/workspace/scratch/60d52100cb25/OficinaPatineteTool-4.7/../sdk-download/r8.jar: OK
+PASS: 116 verificações de protocolo e simulação.
+Tuya local: 43 assertions passed (protocol + virtual device, not physical BLE).
+Android picker: 14 checks passed (event reducer, not an Android device).
+Target scan: 21 checks passed (selection and lifecycle logic, radio not tested).
+Bateria + identidade: 15 verificações OK
+KCQ: 6 verificações OK
+EbikeTests: 43 checks passed
+HandoffTests: 34 checks passed
+Tuya FD50 classic + Security V2: 223 assertions passed (synthetic, no physical BLE).
+Tuya DP monitor/control: 40 checks OK
+warning: [options] bootstrap class path not set in conjunction with -source 8
+warning: [options] source value 8 is obsolete and will be removed in a future release
+warning: [options] target value 8 is obsolete and will be removed in a future release
+warning: [options] To suppress warnings about obsolete options, use -Xlint:-options.
+Note: Some input files use or override a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+4 warnings
+Verifies
+Verified using v1 scheme (JAR signing): false
+Verified using v2 scheme (APK Signature Scheme v2): true
+Verified using v3 scheme (APK Signature Scheme v3): true
+Verified using v3.1 scheme (APK Signature Scheme v3.1): false
+Verified using v4 scheme (APK Signature Scheme v4): false
+Verified for SourceStamp: false
+Number of signers: 1
+package: name='com.ws.eletronica.voltbench' versionCode='26' versionName='4.7.0' platformBuildVersionName='14' platformBuildVersionCode='34' compileSdkVersion='34' compileSdkVersionCodename='14'
+sdkVersion:'26'
+targetSdkVersion:'34'
+uses-permission: name='android.permission.BLUETOOTH' maxSdkVersion='30'
+uses-permission: name='android.permission.BLUETOOTH_ADMIN' maxSdkVersion='30'
+uses-permission: name='android.permission.ACCESS_COARSE_LOCATION'
+uses-permission: name='android.permission.ACCESS_FINE_LOCATION'
+uses-permission: name='android.permission.BLUETOOTH_SCAN'
+uses-permission: name='android.permission.BLUETOOTH_CONNECT'
+uses-permission: name='android.permission.FOREGROUND_SERVICE'
+uses-permission: name='android.permission.FOREGROUND_SERVICE_CONNECTED_DEVICE'
+application-label:'WS Patinete'
+application-icon-160:'res/drawable/ic_bench.xml'
+application: label='WS Patinete' icon='res/drawable/ic_bench.xml'
+application-debuggable
+launchable-activity: name='com.oficina.patinetetool.MainActivity'  label='' icon=''
+feature-group: label=''
+  uses-feature-not-required: name='android.hardware.bluetooth'
+APK: /workspace/scratch/60d52100cb25/OficinaPatineteTool-4.7/build/manual/WS-VoltBench-4.7.0-debug.apk

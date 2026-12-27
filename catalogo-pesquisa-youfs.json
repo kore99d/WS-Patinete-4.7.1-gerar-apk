@@ -1,0 +1,227 @@
+{
+  "schema": 1,
+  "revisao": "2026-12-26",
+  "base": "WS Patinete 3.4.0",
+  "tipo": "catalogo_de_pesquisa_nao_habilita_comandos",
+  "regra": "Identidade BLE e firmware precisam ser confirmados no hardware. Nenhuma entrada autoriza escrita.",
+  "referencias": "LEIA-ME.md, seção 7",
+  "equipamento_referencia": {
+    "anuncio": "MLBU3865088313",
+    "marca_anuncio": "YouFs - Z1",
+    "tensao_nominal_V": 36,
+    "potencia_nominal_W": 350,
+    "tuya_funciona_relatado_pelo_usuario": true,
+    "firmware": null,
+    "dp_map": null,
+    "limite_corrente_A": null,
+    "limite_velocidade_kmh": null,
+    "validado_fisicamente": false
+  },
+  "familias": [
+    {
+      "id": "youfs-z1",
+      "nome": "YouFs-Z1 / YFS-Z1",
+      "modelos_candidatos": [
+        "Foston S09 Pro (kit do anúncio)",
+        "Foston S08/S09 (pista de vendedor)",
+        "Aovo Pro Tuya HH20/variações (pista de vendedor)",
+        "M365 compatível (kit de reposição)"
+      ],
+      "apps": [
+        "YouFs-A",
+        "Youfs Smart",
+        "Tuya",
+        "Glidr iOS"
+      ],
+      "protocolo_candidato": "tuya_fd50_v4_candidate",
+      "estado": "prioridade_1",
+      "referencias": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        9,
+        10,
+        11,
+        12
+      ],
+      "validado_fisicamente_nesta_pesquisa": false,
+      "autoriza_escrita": false,
+      "gatt_candidato": {
+        "service": "0000fd50-0000-1000-8000-00805f9b34fb",
+        "write": "00000001-0000-1001-8001-00805f9b07d0",
+        "notify": "00000002-0000-1001-8001-00805f9b07d0",
+        "nota": "Assinatura de referência de Tuya BLE 4.2, não capturada na placa de referência"
+      }
+    },
+    {
+      "id": "tuya-v3",
+      "nome": "Tuya A201 v3",
+      "modelos_candidatos": [],
+      "apps": [
+        "Tuya",
+        "Smart Life"
+      ],
+      "protocolo_candidato": "tuya_a201_v3",
+      "estado": "driver_experimental_preexistente",
+      "referencias": [
+        11,
+        14
+      ],
+      "validado_fisicamente_nesta_pesquisa": false,
+      "autoriza_escrita": false
+    },
+    {
+      "id": "xiaomi-nb",
+      "nome": "Xiaomi / Ninebot originais",
+      "modelos_candidatos": [
+        "M365",
+        "Ninebot: revisão a identificar"
+      ],
+      "apps": [
+        "ScooterHacking Utility",
+        "DownG",
+        "NineDash",
+        "Scootbatt"
+      ],
+      "protocolo_candidato": "xiaomi_ninebot_by_firmware",
+      "estado": "pesquisa_e_drivers_preexistentes",
+      "referencias": [
+        15,
+        16,
+        17
+      ],
+      "validado_fisicamente_nesta_pesquisa": false,
+      "autoriza_escrita": false
+    },
+    {
+      "id": "vesc",
+      "nome": "VESC",
+      "modelos_candidatos": [
+        "VESC com firmware compatível"
+      ],
+      "apps": [
+        "VESC Tool"
+      ],
+      "protocolo_candidato": "vesc_by_firmware",
+      "estado": "driver_preexistente",
+      "referencias": [
+        18,
+        19
+      ],
+      "validado_fisicamente_nesta_pesquisa": false,
+      "autoriza_escrita": false
+    },
+    {
+      "id": "kcq",
+      "nome": "KCQ / KeChuangqi",
+      "modelos_candidatos": [
+        "KCQScooter03 (uma revisão analisada)",
+        "Two Dogs Droid/Mini Droid (referência fabricante)",
+        "iScooter (algumas revisões)"
+      ],
+      "apps": [
+        "KCQ Scooter"
+      ],
+      "protocolo_candidato": "kcq_candidate",
+      "estado": "pesquisa",
+      "referencias": [
+        20,
+        21,
+        22
+      ],
+      "validado_fisicamente_nesta_pesquisa": false,
+      "autoriza_escrita": false
+    },
+    {
+      "id": "lenzod",
+      "nome": "LENZOD",
+      "modelos_candidatos": [
+        "Speed Pro (projeto comunitário)"
+      ],
+      "apps": [
+        "Lenzod Pro",
+        "SpeedPro"
+      ],
+      "protocolo_candidato": "lenzod_candidate",
+      "estado": "pesquisa",
+      "referencias": [
+        23,
+        24
+      ],
+      "validado_fisicamente_nesta_pesquisa": false,
+      "autoriza_escrita": false
+    },
+    {
+      "id": "minirobot",
+      "nome": "MiniRobot",
+      "modelos_candidatos": [
+        "iScooter (parte do catálogo)"
+      ],
+      "apps": [
+        "MiniRobot"
+      ],
+      "protocolo_candidato": "unknown",
+      "estado": "pesquisa",
+      "referencias": [
+        25
+      ],
+      "validado_fisicamente_nesta_pesquisa": false,
+      "autoriza_escrita": false
+    },
+    {
+      "id": "xbot",
+      "nome": "XBOT / LebiTEC",
+      "modelos_candidatos": [
+        "OEM de Guangzhou Lebi Robotics"
+      ],
+      "apps": [
+        "XBOT",
+        "esphome-xbot"
+      ],
+      "protocolo_candidato": "xbot_candidate",
+      "estado": "pesquisa",
+      "referencias": [
+        26,
+        27
+      ],
+      "validado_fisicamente_nesta_pesquisa": false,
+      "autoriza_escrita": false
+    },
+    {
+      "id": "365go",
+      "nome": "365GO",
+      "modelos_candidatos": [],
+      "apps": [
+        "365GO"
+      ],
+      "protocolo_candidato": "unknown",
+      "estado": "pesquisa",
+      "referencias": [
+        28
+      ],
+      "validado_fisicamente_nesta_pesquisa": false,
+      "autoriza_escrita": false
+    },
+    {
+      "id": "hiboy",
+      "nome": "Hiboy",
+      "modelos_candidatos": [
+        "uma revisão documentada; outras a verificar"
+      ],
+      "apps": [
+        "Hiboy"
+      ],
+      "protocolo_candidato": "hiboy_f1f0_candidate",
+      "estado": "driver_experimental_preexistente",
+      "referencias": [
+        29
+      ],
+      "validado_fisicamente_nesta_pesquisa": false,
+      "autoriza_escrita": false
+    }
+  ]
+}
